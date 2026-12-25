@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.3.1",
-  "file": "voice-ledger-1.3.1.apk",
-  "sha256": "5865cb080521a414d1e804efece5c2fff56510c2a8e85fa614a0776d641e5e39",
-  "notes": "測試更新用，功能和 1.3.0 一樣"
+  "versionCode": 6,
+  "versionName": "1.4.0",
+  "file": "voice-ledger-1.4.0.apk",
+  "sha256": "daf6494ba83b197ef087a11327ec60e454cb2cb6eeabcf2247fad9b1078e6dc4",
+  "notes": "點收音區就能停止，修正重複計算，點一筆可以修改"
 }
