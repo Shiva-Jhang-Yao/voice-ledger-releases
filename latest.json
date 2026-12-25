@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.6.0",
-  "file": "voice-ledger-1.6.0.apk",
-  "sha256": "44dde552cdfb9907d6a33b69f411b1516513b73bafaac12419a408cecffa3fed",
-  "notes": "左滑刪除、可以復原，上一步會先回主畫面"
+  "versionCode": 9,
+  "versionName": "1.7.0",
+  "file": "voice-ledger-1.7.0.apk",
+  "sha256": "3787a4def872ef0ce2a14d7a240436c72ffdc52b7d4e3b854ff77ec73d3afb6e",
+  "notes": "新增桌面小工具，說「小工具加到桌面」就能放上去"
 }
