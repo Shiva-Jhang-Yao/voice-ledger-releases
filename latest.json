@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.7.0",
-  "file": "voice-ledger-1.7.0.apk",
-  "sha256": "3787a4def872ef0ce2a14d7a240436c72ffdc52b7d4e3b854ff77ec73d3afb6e",
-  "notes": "新增桌面小工具，說「小工具加到桌面」就能放上去"
+  "versionCode": 10,
+  "versionName": "1.8.0",
+  "file": "voice-ledger-1.8.0.apk",
+  "sha256": "a8a772e12287091b248a5809c15c8a4f2fcfe4f9ac66ad0a91e07515a8696a55",
+  "notes": "繳信用卡費不再重複計算，可以問「這個月刷卡多少」"
 }
