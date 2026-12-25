@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.4.0",
-  "file": "voice-ledger-1.4.0.apk",
-  "sha256": "daf6494ba83b197ef087a11327ec60e454cb2cb6eeabcf2247fad9b1078e6dc4",
-  "notes": "點收音區就能停止，修正重複計算，點一筆可以修改"
+  "versionCode": 7,
+  "versionName": "1.5.0",
+  "file": "voice-ledger-1.5.0.apk",
+  "sha256": "e2e584e49769f5789c2fbafec112790d10a1163e27659533bc0d6333af778ec4",
+  "notes": "新增每月預算提醒，說「每月預算兩萬」就能設定"
 }
