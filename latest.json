@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "2.2.0",
-  "file": "voice-ledger-2.2.0.apk",
-  "sha256": "9433725739f750307998b5744fb3833dd86bb0c57aac724874db8564c6e23ae9",
-  "notes": "記住分類、常記的一點就記、金額日期分類點一下就能改"
+  "versionCode": 16,
+  "versionName": "2.3.0",
+  "file": "voice-ledger-2.3.0.apk",
+  "sha256": "6820956530c67cf3cd23d29c6d7c85824433b15d204a781541027236669177f0",
+  "notes": "提醒通知上可以直接記帳、小工具拿掉鍵盤並重新排版"
 }
