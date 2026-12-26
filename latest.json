@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.9.0",
-  "file": "voice-ledger-1.9.0.apk",
-  "sha256": "30290ea3bd5357ab6d126cdbe61a93ed267fdf4b8d7f8a969285b6904ca2a405",
-  "notes": "退款、薪水、分期不再記錯，可以問「11月花多少」「咖啡花多少」"
+  "versionCode": 12,
+  "versionName": "2.0.0",
+  "file": "voice-ledger-2.0.0.apk",
+  "sha256": "567fa72c161ae6edbab4d93f1f1453c92df2f4a1c38f67ef934e23e723c5dbd3",
+  "notes": "可以看以前的月份、說「找咖啡」搜尋，晚上九點提醒記帳"
 }
