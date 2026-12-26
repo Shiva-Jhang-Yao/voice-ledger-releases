@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.8.0",
-  "file": "voice-ledger-1.8.0.apk",
-  "sha256": "a8a772e12287091b248a5809c15c8a4f2fcfe4f9ac66ad0a91e07515a8696a55",
-  "notes": "繳信用卡費不再重複計算，可以問「這個月刷卡多少」"
+  "versionCode": 11,
+  "versionName": "1.9.0",
+  "file": "voice-ledger-1.9.0.apk",
+  "sha256": "30290ea3bd5357ab6d126cdbe61a93ed267fdf4b8d7f8a969285b6904ca2a405",
+  "notes": "退款、薪水、分期不再記錯，可以問「11月花多少」「咖啡花多少」"
 }
