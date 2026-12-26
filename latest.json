@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "2.0.0",
-  "file": "voice-ledger-2.0.0.apk",
-  "sha256": "567fa72c161ae6edbab4d93f1f1453c92df2f4a1c38f67ef934e23e723c5dbd3",
-  "notes": "可以看以前的月份、說「找咖啡」搜尋，晚上九點提醒記帳"
+  "versionCode": 13,
+  "versionName": "2.1.0",
+  "file": "voice-ledger-2.1.0.apk",
+  "sha256": "865d1eeb7f36edc88c10fec3a1f113bd6547315d4ec5a2cbe453bd37f08df7b8",
+  "notes": "聽錯字可以點那個字直接改，新增支出圖表"
 }
