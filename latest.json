@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "2.4.0",
-  "file": "voice-ledger-2.4.0.apk",
-  "sha256": "aa280649faaa3003633c76f9f99cc0a68b2e280834a6602a8c68a18bcf3aba5f",
-  "notes": "聽不懂或聽得很勉強的句子，可以請 Claude 整理，你說「對」才記。到設定貼上自己的 Claude 金鑰就會啟用。"
+  "versionCode": 18,
+  "versionName": "2.5.0",
+  "file": "voice-ledger-2.5.0.apk",
+  "sha256": "ce0709162a0d22df84bb75ef54366d738cec25456296f8c934bb1730b5440ad6",
+  "notes": "訂閱有自己的分頁，每一頁盡量不用捲動，記完一筆就停止聽。「一百九十九八號扣款」一口氣說也聽得懂。"
 }
