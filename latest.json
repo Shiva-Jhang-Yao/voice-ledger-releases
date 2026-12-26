@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "2.7.0",
-  "file": "voice-ledger-2.7.0.apk",
-  "sha256": "fdb056b70efa4f21f5333a7f85fcc1284077b3285e4edb4a5ad91730ac3cf8b8",
-  "notes": "記住改過的錯字、分類預算、每月 1 號的小結、訂閱健檢、年度報告"
+  "versionCode": 21,
+  "versionName": "2.8.0",
+  "file": "voice-ledger-2.8.0.apk",
+  "sha256": "f3321b53a8f7263cdb1f8685e9782dcbbaf6d39c47e3c37bb20b50b417388eea",
+  "notes": "記好後自動回首頁、首頁可以查怎麼說、記好會震動"
 }
