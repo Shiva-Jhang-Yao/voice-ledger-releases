@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "2.8.0",
-  "file": "voice-ledger-2.8.0.apk",
-  "sha256": "f3321b53a8f7263cdb1f8685e9782dcbbaf6d39c47e3c37bb20b50b417388eea",
-  "notes": "記好後自動回首頁、首頁可以查怎麼說、記好會震動"
+  "versionCode": 22,
+  "versionName": "2.9.0",
+  "file": "voice-ledger-2.9.0.apk",
+  "sha256": "325052a619c103a3afea4f037df0f381dfc9b4b419202716c986534a852a0758",
+  "notes": "紀錄頁可以搜尋、桌面小工具點一下就再記一次"
 }
