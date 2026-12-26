@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "2.10.0",
-  "file": "voice-ledger-2.10.0.apk",
-  "sha256": "87a22a6eb7172a4d23d1495754f4df0419b5a82e0d2f594c16f831fc0ef0e083",
-  "notes": "匯出 Excel 表格、換成灰藍到灰紫的配色"
+  "versionCode": 24,
+  "versionName": "2.11.0",
+  "file": "voice-ledger-2.11.0.apk",
+  "sha256": "1b5744a0c48728b6b709f19b901da4f894fbfc0b13baeb1e792e2b500ec5dbfa",
+  "notes": "桌面小工具變成九種；可以匯出 Excel 表格；換成灰藍到灰紫的配色"
 }
