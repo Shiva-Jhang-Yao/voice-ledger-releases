@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "2.5.0",
-  "file": "voice-ledger-2.5.0.apk",
-  "sha256": "ce0709162a0d22df84bb75ef54366d738cec25456296f8c934bb1730b5440ad6",
-  "notes": "訂閱有自己的分頁，每一頁盡量不用捲動，記完一筆就停止聽。「一百九十九八號扣款」一口氣說也聽得懂。"
+  "versionCode": 19,
+  "versionName": "2.6.0",
+  "file": "voice-ledger-2.6.0.apk",
+  "sha256": "016a652ee91555b51d09e9eb3a724a91bc0fb279587d71bcedb30e6f7fe1b3f3",
+  "notes": "左右滑就能換分頁，收音區只留在首頁，更新時不會再自己開始聽。左滑刪除要滑過一半才會刪。"
 }
