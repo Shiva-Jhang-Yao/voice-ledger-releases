@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "2.6.0",
-  "file": "voice-ledger-2.6.0.apk",
-  "sha256": "016a652ee91555b51d09e9eb3a724a91bc0fb279587d71bcedb30e6f7fe1b3f3",
-  "notes": "左右滑就能換分頁，收音區只留在首頁，更新時不會再自己開始聽。左滑刪除要滑過一半才會刪。"
+  "versionCode": 20,
+  "versionName": "2.7.0",
+  "file": "voice-ledger-2.7.0.apk",
+  "sha256": "fdb056b70efa4f21f5333a7f85fcc1284077b3285e4edb4a5ad91730ac3cf8b8",
+  "notes": "記住改過的錯字、分類預算、每月 1 號的小結、訂閱健檢、年度報告"
 }
