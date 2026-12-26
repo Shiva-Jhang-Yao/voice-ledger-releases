@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "2.3.0",
-  "file": "voice-ledger-2.3.0.apk",
-  "sha256": "6820956530c67cf3cd23d29c6d7c85824433b15d204a781541027236669177f0",
-  "notes": "提醒通知上可以直接記帳、小工具拿掉鍵盤並重新排版"
+  "versionCode": 17,
+  "versionName": "2.4.0",
+  "file": "voice-ledger-2.4.0.apk",
+  "sha256": "aa280649faaa3003633c76f9f99cc0a68b2e280834a6602a8c68a18bcf3aba5f",
+  "notes": "聽不懂或聽得很勉強的句子，可以請 Claude 整理，你說「對」才記。到設定貼上自己的 Claude 金鑰就會啟用。"
 }
