@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "2.9.0",
-  "file": "voice-ledger-2.9.0.apk",
-  "sha256": "325052a619c103a3afea4f037df0f381dfc9b4b419202716c986534a852a0758",
-  "notes": "紀錄頁可以搜尋、桌面小工具點一下就再記一次"
+  "versionCode": 23,
+  "versionName": "2.10.0",
+  "file": "voice-ledger-2.10.0.apk",
+  "sha256": "87a22a6eb7172a4d23d1495754f4df0419b5a82e0d2f594c16f831fc0ef0e083",
+  "notes": "匯出 Excel 表格、換成灰藍到灰紫的配色"
 }
