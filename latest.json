@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "2.1.1",
-  "file": "voice-ledger-2.1.1.apk",
-  "sha256": "13a43921ace16d8e12d9d8acdea40de00615b99a26547a1f04c0671de109f25f",
-  "notes": "圖表、紀錄、設定頁不再自動開麥克風"
+  "versionCode": 15,
+  "versionName": "2.2.0",
+  "file": "voice-ledger-2.2.0.apk",
+  "sha256": "9433725739f750307998b5744fb3833dd86bb0c57aac724874db8564c6e23ae9",
+  "notes": "記住分類、常記的一點就記、金額日期分類點一下就能改"
 }
