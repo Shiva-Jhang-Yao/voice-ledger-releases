@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "2.11.0",
-  "file": "voice-ledger-2.11.0.apk",
-  "sha256": "1b5744a0c48728b6b709f19b901da4f894fbfc0b13baeb1e792e2b500ec5dbfa",
-  "notes": "桌面小工具變成九種；可以匯出 Excel 表格；換成灰藍到灰紫的配色"
+  "versionCode": 25,
+  "versionName": "2.12.0",
+  "file": "voice-ledger-2.12.0.apk",
+  "sha256": "b54d1f8eaa49a340781e39334d767098084a81c02e6a6e0a35ccff15637dcbb5",
+  "notes": "聽得更準：「都刷卡」的幾筆都會記，「剛剛買咖啡 65」記成新的一筆，「我不要訂 Netflix 了」「Netflix 改成每月 5 號扣」也聽得懂。名稱自動變短。可以問「上次剪頭髮多少錢」「我有哪些訂閱」「Netflix 什麼時候扣款」。說「再記一筆咖啡」就照上次記。說「整理其他」可以把沒分類的分好，以後自動分對。"
 }
