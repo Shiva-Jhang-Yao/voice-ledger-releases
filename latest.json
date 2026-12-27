@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "2.13.0",
-  "file": "voice-ledger-2.13.0.apk",
-  "sha256": "464a1fd85abf19d05fea0c00a668ae997e8769bbb88bdc14e741a832e4148171",
-  "notes": "記帳更準：找零、加油 95、兩筆加總、一人多少、Netflix 換方案都不會再記錯。可以問「昨天買了什麼」「有沒有重複記」，說「記錯了」就能改。付款方式點一下就改，也能設平常怎麼付。同一天記到一樣的會先問。"
+  "versionCode": 29,
+  "versionName": "2.14.0",
+  "file": "voice-ledger-2.14.0.apk",
+  "sha256": "d8b108c24baff4dba7881cdd3814f45c0b96e41d15d2764159223abfaf09df78",
+  "notes": "備份更安全：換手機選到舊備份會先問，還會多留七天。聽錯字（五餐、加有）會換回午餐、加油。自動分類認得更多東西。帳多了也不會變慢。"
 }
