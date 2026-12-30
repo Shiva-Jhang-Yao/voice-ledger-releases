@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "2.16.1",
-  "file": "voice-ledger-2.16.1.apk",
-  "sha256": "538e9192926aafc72004bcfba3efc6ebc7553749fa5537797b7e864e665ef269",
-  "notes": "修好「平常怎麼付」；雲端備份會說明卡在哪；圖片直接顯示在清單上，點一下看大圖"
+  "versionCode": 33,
+  "versionName": "2.16.2",
+  "file": "voice-ledger-2.16.2.apk",
+  "sha256": "21addab7a535cf3e73950fb046e4b98e433f90930659c338da0d657adb29e6d0",
+  "notes": "修好少數說法會閃退；合併舊備份不會蓋掉現在的設定，取消的訂閱也不會又扣款；再記一次不會帶到舊圖片"
 }
