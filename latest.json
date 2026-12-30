@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "2.16.0",
-  "file": "voice-ledger-2.16.0.apk",
-  "sha256": "9d141595d7917a2040affb48a35821a63fa42b54b82b49e235eb27b237279781",
-  "notes": "可以備份到 Google 雲端硬碟，手機掉了也拿得回來；點進任何一筆可以加圖片"
+  "versionCode": 32,
+  "versionName": "2.16.1",
+  "file": "voice-ledger-2.16.1.apk",
+  "sha256": "538e9192926aafc72004bcfba3efc6ebc7553749fa5537797b7e864e665ef269",
+  "notes": "修好「平常怎麼付」；雲端備份會說明卡在哪；圖片直接顯示在清單上，點一下看大圖"
 }
