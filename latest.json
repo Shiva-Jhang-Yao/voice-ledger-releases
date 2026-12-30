@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "2.16.2",
-  "file": "voice-ledger-2.16.2.apk",
-  "sha256": "21addab7a535cf3e73950fb046e4b98e433f90930659c338da0d657adb29e6d0",
-  "notes": "修好少數說法會閃退；合併舊備份不會蓋掉現在的設定，取消的訂閱也不會又扣款；再記一次不會帶到舊圖片"
+  "versionCode": 34,
+  "versionName": "2.17.0",
+  "file": "voice-ledger-2.17.0.apk",
+  "sha256": "d626fc75b28f27ca0aeb9acd8363075622921f2afaaabe9536d1efbc1426d604",
+  "notes": "首頁打字時畫面不再跳動；分頁順序可以自己排（設定→分頁順序）；紀錄頁每天一條標題，日期和當天總額同一列；「再加 20」「這三天午餐都是 100」聽得懂了，也修正幾種會記錯的說法"
 }
