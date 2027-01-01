@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "2.18.0",
-  "file": "voice-ledger-2.18.0.apk",
-  "sha256": "494f68518355ff971da8a88fdd1d205c5f7dd919030a08e9315a5ebebbb016eb",
-  "notes": "左滑不再刪除，在帳目上滑也是換頁；要刪就點進那一筆按「刪除」，按錯可以復原。「午餐 120 晚餐忘記多少」會先記午餐再問晚餐；「一千五我出」「我出一半」聽得懂了"
+  "versionCode": 36,
+  "versionName": "2.19.0",
+  "file": "voice-ledger-2.19.0.apk",
+  "sha256": "7c6581175c2d3005deb6ab47b6b82317164c0413b791ad07730c1279b3f6ffeb",
+  "notes": "首頁拿掉「點一下，再記一次」，空間留給今天和前幾天的帳"
 }
