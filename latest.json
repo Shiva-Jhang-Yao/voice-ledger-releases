@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "2.19.0",
-  "file": "voice-ledger-2.19.0.apk",
-  "sha256": "7c6581175c2d3005deb6ab47b6b82317164c0413b791ad07730c1279b3f6ffeb",
-  "notes": "首頁拿掉「點一下，再記一次」，空間留給今天和前幾天的帳"
+  "versionCode": 37,
+  "versionName": "2.20.0",
+  "file": "voice-ledger-2.20.0.apk",
+  "sha256": "cbf65fcf3da64b8ed16b01db800964ddf9c40b184a9b404cb7755afba716f9a6",
+  "notes": "從小工具記好會自動收起來，說錯了按「復原」，每一天用色帶分開"
 }
